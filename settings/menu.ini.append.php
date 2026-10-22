@@ -7,6 +7,9 @@ Part[ocdropboxnavigationpart]=OCDropbox
 Tabs[]=ocdropbox
 
 [Topmenu_ocdropbox]
+# Icon: the name of an icon admin4 draws before the tab's name, from design.ini
+# [AdminDesignSettings] IconList[] (Bootstrap Icons); a name it does not know draws no icon.
+Icon=cloud-arrow-down
 NavigationPartIdentifier=ocdropboxnavigationpart
 Name=Dropbox
 Tooltip=Dropbox dashboard
