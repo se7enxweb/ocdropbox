@@ -1,17 +1,16 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <software>
     <metadata>
-        <name>OC Dropbox</name>
-        <version>1.0 alpha</version>
-        <copyright>Copyright (C) 2011 OpenContent</copyright>
+        <name>OpenContent Dropbox</name>
+        <version>1.0-alpha</version>
+        <copyright>Copyright (C) 2011 OpenContent. Copyright (C) 1998 - 2026 7x and the Exponential Foundation.</copyright>
         <license>GNU General Public License v2.0</license>
-        <info_url>http://www.opencontent.it</info_url>
-    </metadata>
+        <info_url>https://github.com/se7enxweb/ocdropbox</info_url>
 
-    <dependencies>
-        <uses>
-        </uses>
-        <requires>
-        </requires>
-    </dependencies>
+        <software>
+            <uses>
+                <name>Dropbox SDK for PHP (API v1)</name>
+            </uses>
+        </software>
+    </metadata>
 </software>

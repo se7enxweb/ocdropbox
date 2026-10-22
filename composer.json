@@ -1,0 +1,37 @@
+{
+    "name": "se7enxweb/ocdropbox",
+    "description": "Exponential extension, an unfinished prototype of a Dropbox folder importer: a cronjob that creates folders and files from a Dropbox folder in the content tree, and an admin tab to connect a Dropbox account.",
+    "type": "ezpublish-legacy-extension",
+    "keywords": [ "Exponential", "extension", "dropbox", "import", "cronjob", "prototype" ],
+    "homepage": "https://github.com/se7enxweb/ocdropbox",
+    "license": "GPL-2.0-only",
+    "authors": [
+        {
+            "name": "OpenContent",
+            "homepage": "http://www.opencontent.it",
+            "role": "Original Author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/ocdropbox/issues",
+        "source": "https://github.com/se7enxweb/ocdropbox"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "require": {
+        "php": ">=8.0",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "se7enxweb/ezpublish-legacy-installer": "*"
+    },
+    "extra": {
+        "ezpublish-legacy-extension-name": "ocdropbox",
+        "installer-name": "ocdropbox"
+    }
+}
