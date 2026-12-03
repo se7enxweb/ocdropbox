@@ -221,3 +221,5 @@ ocdropbox was started by OpenContent (http://www.opencontent.it) in 2011 for
 eZ Publish 4, the content management system eZ Systems developed until its
 creator discontinued it. 7x maintains the code for Exponential, which continues
 that code base. See [CHANGELOG.md](CHANGELOG.md).
+
+**Official status:** Officially Approved for Exponential 6.

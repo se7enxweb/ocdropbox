@@ -13,7 +13,8 @@ class ocdropboxInfo
     {
         return array(
             'Name' => "<a href='https://github.com/se7enxweb/ocdropbox'>OpenContent Dropbox</a> extension",
-            'Version' => "1.0-alpha",
+            'Version' => "0.0.0.1",
+            'Official status' => "Approved",
             'Copyright' => array( "Copyright (C) 2011 <a href='http://www.opencontent.it'>OpenContent</a>",
                                   "Copyright (C) 1998 - 2026 7x and the Exponential Foundation" ),
             'Author' => "OpenContent and 7x",
